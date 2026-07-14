@@ -1,0 +1,21 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.streamlit/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+
+# Generated outputs (re-created by `python main.py`)
+outputs/*.png
+outputs/*.csv
+
+# Editor / OS
+.DS_Store
+*.egg-info/

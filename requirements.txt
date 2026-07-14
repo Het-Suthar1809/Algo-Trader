@@ -1,0 +1,26 @@
+# Core data & numerics
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Data acquisition
+yfinance>=0.2.40
+
+# Machine learning
+scikit-learn>=1.3.0
+xgboost>=2.0.0
+
+# Plotting
+matplotlib>=3.7.0
+
+# GUI dashboard (streamlit run app.py)
+streamlit>=1.35.0
+
+# Config / env
+python-dotenv>=1.0.0
+
+# Testing
+pytest>=7.4.0
+
+# Optional -- only needed if you wire up live paper trading via Alpaca
+# (see src/execution/broker.py and src/execution/stream.py)
+# alpaca-py>=0.33.0
